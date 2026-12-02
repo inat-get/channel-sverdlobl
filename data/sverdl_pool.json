@@ -1,9 +1,4 @@
 {
-  "af64f738-ae37-4ac5-ad5b-2bf0e8cb11f9": {
-    "created_at": "2026-06-04",
-    "faves_count": 1,
-    "taxon_id": 556656
-  },
   "180ee4c7-19a8-4f72-980b-c21bd9106321": {
     "created_at": "2026-06-08",
     "faves_count": 1,
@@ -378,5 +373,10 @@
     "created_at": "2026-11-27",
     "faves_count": 1,
     "taxon_id": 558596
+  },
+  "90620b4c-f8ba-4326-88eb-cff83c248abc": {
+    "created_at": "2026-11-17",
+    "faves_count": 1,
+    "taxon_id": 203153
   }
 }
