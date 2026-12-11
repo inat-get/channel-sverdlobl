@@ -318,5 +318,15 @@
     "created_at": "2026-12-01",
     "faves_count": 1,
     "taxon_id": 170260
+  },
+  "5e054664-e109-4bf9-9d93-a65086c059b8": {
+    "created_at": "2026-12-10",
+    "faves_count": 1,
+    "taxon_id": 144510
+  },
+  "4f027f08-5d98-4092-979c-4cbf54012d1f": {
+    "created_at": "2026-07-02",
+    "faves_count": 1,
+    "taxon_id": 48685
   }
 }
