@@ -1,18 +1,8 @@
 {
-  "85c110f1-fc7d-43ac-a9ae-69784cef4970": {
-    "created_at": "2026-06-21",
-    "faves_count": 1,
-    "taxon_id": 13695
-  },
   "479f476d-36cd-43f1-b411-ad27bb69fd8b": {
     "created_at": "2026-06-24",
     "faves_count": 1,
     "taxon_id": 128599
-  },
-  "394ba07c-e31a-416f-a27a-cfb26461ef78": {
-    "created_at": "2026-06-21",
-    "faves_count": 1,
-    "taxon_id": 325996
   },
   "8060e5a2-20d4-4612-a4e6-a1b978d83926": {
     "created_at": "2026-07-01",
@@ -293,11 +283,6 @@
     "created_at": "2026-12-01",
     "faves_count": 1,
     "taxon_id": 170260
-  },
-  "5e054664-e109-4bf9-9d93-a65086c059b8": {
-    "created_at": "2026-12-10",
-    "faves_count": 1,
-    "taxon_id": 144510
   },
   "11de119a-5353-4f45-8909-ecdbcbd0aee2": {
     "created_at": "2026-12-07",
